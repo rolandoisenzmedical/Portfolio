@@ -6,7 +6,7 @@
   <meta name="description" content="Freelance WordPress development and product catalog websites by Rolando III Ebuenga.">
   <title>Rolando III Ebuenga | Freelance Web Developer</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=232619a4e7">
+  <link rel="stylesheet" href="style.css?v=4565f9ceba">
 </head>
 <body class="home-page">
   <a href="#main" class="skip">Skip to content</a>
@@ -19,15 +19,45 @@
     </nav>
   </header>
   <main id="main" class="frame">
-    <section class="hero" aria-labelledby="home-title">
-      <div>
+    <section class="hero intro-panel" aria-labelledby="home-title">
+      <div class="intro-content">
         <p class="role">Freelance web developer</p>
-        <h1 id="home-title">Rolando III<br>Ebuenga<span>.</span></h1>
+        <h1 id="home-title">Rolando III Ebuenga<span>.</span></h1>
+        <p class="intro-summary">I’m an IT graduate who builds websites, dashboards, and reports that make information easier to use.</p>
+        <div class="intro-links">
+          <a class="intro-action" href="#work">View my work <span aria-hidden="true">↓</span></a>
+          <a href="https://github.com/rolandoisenzmedical">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
-      <div class="hero-copy">
-        <p>I’m an IT graduate and freelance web developer. I enjoy building websites that help people find what they need.</p>
-        <div class="hero-links"><a href="#work" class="text-link">Explore my work <span aria-hidden="true">↓</span></a><a href="https://github.com/rolandoisenzmedical" class="text-link">GitHub <span aria-hidden="true">↗</span></a></div>
-      </div>
+    </section>
+
+    <section class="tech-strip" aria-labelledby="tech-title">
+      <h2 class="section-label" id="tech-title">Tools I use</h2>
+      <input type="checkbox" id="pause-tech"><label for="pause-tech">Pause animation</label>
+      <div class="tech-window"><div class="tech-track">
+        <ul class="tech-row" role="list">
+          <li><img src="tool-icons/javascript.svg" width="22" height="22" alt="">JavaScript</li>
+          <li><img src="tool-icons/php.svg" width="22" height="22" alt="">PHP</li>
+          <li><img src="tool-icons/sql.svg" width="22" height="22" alt="">SQL</li>
+          <li><img src="tool-icons/excel.svg" width="22" height="22" alt="">Excel</li>
+          <li><img src="tool-icons/spreadsheets.svg" width="22" height="22" alt="">Spreadsheets</li>
+          <li><img src="tool-icons/laravel.svg" width="22" height="22" alt="">Laravel</li>
+          <li><img src="tool-icons/react.svg" width="22" height="22" alt="">React</li>
+          <li><img src="tool-icons/tailwind-css.svg" width="22" height="22" alt="">Tailwind CSS</li>
+          <li><img src="tool-icons/html5.svg" width="22" height="22" alt="">HTML5</li>
+        </ul>
+        <ul class="tech-row" aria-hidden="true">
+          <li><img src="tool-icons/javascript.svg" width="22" height="22" alt="">JavaScript</li>
+          <li><img src="tool-icons/php.svg" width="22" height="22" alt="">PHP</li>
+          <li><img src="tool-icons/sql.svg" width="22" height="22" alt="">SQL</li>
+          <li><img src="tool-icons/excel.svg" width="22" height="22" alt="">Excel</li>
+          <li><img src="tool-icons/spreadsheets.svg" width="22" height="22" alt="">Spreadsheets</li>
+          <li><img src="tool-icons/laravel.svg" width="22" height="22" alt="">Laravel</li>
+          <li><img src="tool-icons/react.svg" width="22" height="22" alt="">React</li>
+          <li><img src="tool-icons/tailwind-css.svg" width="22" height="22" alt="">Tailwind CSS</li>
+          <li><img src="tool-icons/html5.svg" width="22" height="22" alt="">HTML5</li>
+        </ul>
+      </div></div>
     </section>
 
     <section class="work" id="work" aria-labelledby="work-title">
@@ -46,16 +76,22 @@
       </article>
     </section>
 
-    <section class="about" id="about" aria-labelledby="about-title">
-      <div class="about-sidebar">
-        <h2 class="section-label" id="about-title">About me</h2>
+    <section class="about about-panel" id="about" aria-labelledby="about-title">
+      <h2 class="section-label" id="about-title">About me</h2>
+      <div class="about-profile">
         <div class="about-photo" role="img" aria-label="Portrait placeholder"></div>
-      </div>
-      <div>
-        <p class="about-lead">I’m Rolando III Ebuenga, an IT graduate interested in web development and computer networking.</p>
-        <div class="services">
-          <article><h3>Information technology</h3><p>I put my IT studies into practice by building a WordPress theme and searchable catalog for I-Senz Medical.</p></article>
-          <article><h3>Cisco Networking Academy</h3><p>I earned a networking certificate through Cisco Networking Academy.</p></article>
+        <div class="about-copy">
+          <p class="about-lead">Web development, data, and computer networking</p>
+          <p>I put that into practice with I-Senz Medical, where I built a WordPress theme and organized a searchable product catalog. <a href="i-senz-medical.html">See how I built it</a>.</p>
+          <div class="about-background">
+            <section>
+              <h3>Dashboards and reports</h3>
+              <p>I use SQL, Excel, and spreadsheets to organize data and present it in dashboards and reports.</p>
+            </section>
+            <dl class="credential">
+              <div><dt>Cisco Networking Academy</dt><dd>Networking certificate</dd></div>
+            </dl>
+          </div>
         </div>
       </div>
     </section>
