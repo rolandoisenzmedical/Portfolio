@@ -240,3 +240,27 @@ h1 { font-size: clamp(3.45rem, 7.5vw, 6.5rem); letter-spacing: -.075em; line-hei
 @media (max-width: 520px) {
   .certificate-grid { grid-template-columns: minmax(0, 1fr); max-width: 24rem; }
 }
+
+.home-page .intro-panel { padding: clamp(1.85rem, 4vw, 3.25rem) clamp(1.15rem, 4vw, 3rem); }
+.intro-panel h1 { font-size: clamp(2rem, 5vw, 4rem); }
+.intro-summary { max-width: 53ch; }
+.project-copy > p:not(.project-type) { max-width: 45ch; }
+.about.about-panel { margin: 2.3rem 0 0; padding: 1.35rem 0 0; border: 0; border-top: 1px solid var(--rule); border-radius: 0; background: none; }
+.bio-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: .85rem clamp(1rem, 5vw, 3rem); max-width: 61rem; margin-top: .65rem; color: var(--muted); }
+.bio-grid h2, .bio-grid h3 { color: var(--ink); margin: 0 0 .45rem; font-size: 1.25rem; line-height: 1.35; letter-spacing: -.02em; }
+.certificates { margin: 2.3rem 0 0; padding-top: 1.35rem; }
+.certificates h3 { text-align: center; }
+.certificate-grid { max-width: 37rem; }
+@media (max-width: 520px) { .certificate-grid { max-width: 23rem; } }
+.contact { margin-top: 2.3rem; padding: clamp(1rem, 2.5vw, 1.5rem); border: 1px solid var(--rule); border-radius: .65rem; background: var(--surface); }
+.contact h2 { font-size: 1.25rem; line-height: 1.35; letter-spacing: -.02em; }
+.contact-links { gap: .5rem; }
+.contact-links a { min-height: 44px; justify-content: center; padding: .42rem .74rem; border: 1px solid #527067; border-radius: .35rem; background: var(--paper); color: var(--ink); text-decoration: none; }
+.contact-links a:hover { border-color: var(--accent); color: var(--accent); }
+.tech-strip { margin-top: 2rem; }
+.footer-shell { margin-top: 1.8rem; }
+@media (max-width: 650px) { .bio-grid { grid-template-columns: minmax(0, 1fr); } }
+
+.site-nav { gap: .2rem; padding: .23rem; }
+.site-nav a { display: inline-flex; align-items: center; justify-content: center; min-height: 2.25rem; padding: .2rem clamp(.53rem, 1.7vw, .9rem); border-radius: .4rem; color: var(--ink); }
+.site-nav a:hover { background: var(--paper); color: var(--accent); text-decoration: none; }
