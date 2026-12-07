@@ -264,3 +264,18 @@ h1 { font-size: clamp(3.45rem, 7.5vw, 6.5rem); letter-spacing: -.075em; line-hei
 .site-nav { gap: .2rem; padding: .23rem; }
 .site-nav a { display: inline-flex; align-items: center; justify-content: center; min-height: 2.25rem; padding: .2rem clamp(.53rem, 1.7vw, .9rem); border-radius: .4rem; color: var(--ink); }
 .site-nav a:hover { background: var(--paper); color: var(--accent); text-decoration: none; }
+
+/* Reveal a panel once. Content remains visible without the optional script. */
+@media (prefers-reduced-motion: no-preference) {
+  .reveal-panel {
+    transition: opacity .42s ease-out, transform .42s ease-out, outline-color .65s ease-out;
+    outline: 1px solid transparent;
+    outline-offset: 4px;
+  }
+  .reveal-panel.reveal-pending {
+    opacity: 0;
+    transform: translateY(.8rem);
+    outline-color: var(--accent);
+  }
+  .reveal-panel:focus-within { transition: none; }
+}
