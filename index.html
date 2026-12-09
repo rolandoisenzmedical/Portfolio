@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; script-src 'self' 'sha256-n6IGTZyJ6vr4LHFQEsKiU3Hs4DXbDeU4SscNg7uSLZw='; object-src 'none'; form-action 'none'; img-src 'self'; style-src 'self'; font-src 'self'; manifest-src 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; script-src 'self' 'sha256-w66vWlmZHFaMPfD83FPFvVsLNlZRR0gwAZr/IxrS1YE='; object-src 'none'; form-action 'none'; img-src 'self'; style-src 'self'; font-src 'self'; manifest-src 'self'">
   <meta name="referrer" content="no-referrer">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
@@ -25,7 +25,7 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
   <link rel="preload" href="fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=149bd14682">
+  <link rel="stylesheet" href="style.css?v=22d4d5dc7c">
   <script src="scroll-reveal.js" defer></script>
   <script type="application/ld+json">
   {
@@ -112,6 +112,20 @@
           <img src="imosti-thumbnail.webp" width="1280" height="850" loading="lazy" decoding="async" alt="IMOSTI learner evaluation form showing its four steps and blank learner information fields">
         </a>
       </article>
+      <article class="project habitivity-project" aria-labelledby="habitivity-title">
+        <div class="project-copy">
+          <p class="project-type">Personal Project</p>
+          <h3 id="habitivity-title"><a href="https://github.com/rolandoisenzmedical/habitivity-track">Habitivity</a></h3>
+          <p>I built a mobile-first habit tracker for setting goals, logging daily check-ins, and reviewing progress. It saves check-ins offline and syncs them across devices once reconnected.</p>
+          <ul class="stack" aria-label="Project technologies">
+            <li>React</li><li>TypeScript</li><li>PostgreSQL</li>
+          </ul>
+          <a class="text-link" href="https://github.com/rolandoisenzmedical/habitivity-track">View on GitHub</a>
+        </div>
+        <a class="project-thumbnail habitivity-thumbnail" href="https://github.com/rolandoisenzmedical/habitivity-track" aria-label="View Habitivity on GitHub">
+          <img src="habitivity-mark.png" width="192" height="192" loading="lazy" alt="">
+        </a>
+      </article>
     </section>
 
     <section class="tech-strip" aria-labelledby="tech-title">
@@ -133,30 +147,42 @@
       </svg>
       <div class="tech-window"><div class="tech-track">
         <ul class="tech-row" role="list">
-          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-javascript"></use></svg>JavaScript</li>
-          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-typescript"></use></svg>TypeScript</li>
-          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-php"></use></svg>PHP</li>
+          <li class="tech-group-label">Data and reporting</li>
           <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-sql"></use></svg>SQL</li>
           <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-excel"></use></svg>Excel</li>
           <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-spreadsheets"></use></svg>Spreadsheets</li>
-          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-laravel"></use></svg>Laravel</li>
-          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-react"></use></svg>React</li>
+          <li class="tech-group-label">Databases and backend</li>
+          <li><img src="tool-icons/postgresql.svg" width="22" height="22" alt="">PostgreSQL</li>
           <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-supabase"></use></svg>Supabase</li>
-          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-tailwind-css"></use></svg>Tailwind CSS</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-php"></use></svg>PHP</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-laravel"></use></svg>Laravel</li>
+          <li><img src="tool-icons/nodejs.svg" width="22" height="22" alt="">Node.js</li>
+          <li class="tech-group-label">Frontend development</li>
           <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-html5"></use></svg>HTML5</li>
+          <li><img src="tool-icons/css3.svg" width="22" height="22" alt="">CSS</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-tailwind-css"></use></svg>Tailwind CSS</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-javascript"></use></svg>JavaScript</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-typescript"></use></svg>TypeScript</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-react"></use></svg>React</li>
         </ul>
         <ul class="tech-row" aria-hidden="true">
-          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-javascript"></use></svg>JavaScript</li>
-          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-typescript"></use></svg>TypeScript</li>
-          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-php"></use></svg>PHP</li>
+          <li class="tech-group-label">Data and reporting</li>
           <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-sql"></use></svg>SQL</li>
           <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-excel"></use></svg>Excel</li>
           <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-spreadsheets"></use></svg>Spreadsheets</li>
-          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-laravel"></use></svg>Laravel</li>
-          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-react"></use></svg>React</li>
+          <li class="tech-group-label">Databases and backend</li>
+          <li><img src="tool-icons/postgresql.svg" width="22" height="22" alt="">PostgreSQL</li>
           <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-supabase"></use></svg>Supabase</li>
-          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-tailwind-css"></use></svg>Tailwind CSS</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-php"></use></svg>PHP</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-laravel"></use></svg>Laravel</li>
+          <li><img src="tool-icons/nodejs.svg" width="22" height="22" alt="">Node.js</li>
+          <li class="tech-group-label">Frontend development</li>
           <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-html5"></use></svg>HTML5</li>
+          <li><img src="tool-icons/css3.svg" width="22" height="22" alt="">CSS</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-tailwind-css"></use></svg>Tailwind CSS</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-javascript"></use></svg>JavaScript</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-typescript"></use></svg>TypeScript</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-react"></use></svg>React</li>
         </ul>
       </div></div>
     </section>
