@@ -1,0 +1,8 @@
+{
+  "name": "rolando-portfolio",
+  "private": true,
+  "description": "Static portfolio site for Rolando III Ebuenga",
+  "scripts": {
+    "check": "node scripts/check.mjs"
+  }
+}

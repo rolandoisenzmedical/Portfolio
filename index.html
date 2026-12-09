@@ -2,9 +2,12 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; script-src 'self'; object-src 'none'; form-action 'none'; img-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; script-src 'self' 'sha256-n6IGTZyJ6vr4LHFQEsKiU3Hs4DXbDeU4SscNg7uSLZw='; object-src 'none'; form-action 'none'; img-src 'self'; style-src 'self'; font-src 'self'; manifest-src 'self'">
   <meta name="referrer" content="no-referrer">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#111419">
+  <meta name="author" content="Rolando III Ebuenga">
   <meta name="description" content="Portfolio of Rolando III Ebuenga, a freelance web developer. Explore his WordPress catalog and maritime training evaluation projects.">
   <title>Rolando III Ebuenga | Freelance Developer</title>
   <meta property="og:type" content="website">
@@ -19,8 +22,40 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://rolandoisenzmedical.github.io/Portfolio/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=12e6672513">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preload" href="fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=149bd14682">
   <script src="scroll-reveal.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Rolando III Ebuenga",
+      "jobTitle": "Freelance Developer",
+      "url": "https://rolandoisenzmedical.github.io/Portfolio/",
+      "email": "mailto:ebuenga.rolando2003@gmail.com",
+      "sameAs": [
+        "https://github.com/rolandoisenzmedical",
+        "https://ph.linkedin.com/in/rolando-iii-ebuenga-747231304"
+      ],
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Granby Colleges of Science and Technology"
+      },
+      "knowsAbout": [
+        "Web development",
+        "WordPress",
+        "PHP",
+        "TypeScript",
+        "React",
+        "Computer networking"
+      ]
+    }
+  }
+  </script>
 </head>
 <body class="home-page">
   <a href="#main" class="skip">Skip to content</a>
@@ -32,7 +67,7 @@
       <a href="#contact">Contact</a>
     </nav>
   </header>
-  <main id="main" class="frame">
+  <main id="main" class="frame" tabindex="-1">
     <section class="hero intro-panel" aria-labelledby="home-title">
       <div class="intro-content">
         <p class="role">Freelance Developer</p>
@@ -57,14 +92,14 @@
             <a class="text-link" href="i-senz-medical.html">Read the case study <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <a class="project-thumbnail" href="i-senz-medical.html" aria-label="View the I-Senz Medical case study"><img src="project-home.webp" width="1280" height="850" alt="I-Senz Medical homepage with links to products and suppliers"></a>
+        <a class="project-thumbnail" href="i-senz-medical.html" aria-label="View the I-Senz Medical case study"><img src="project-home.webp" srcset="project-home-640.webp 640w, project-home-960.webp 960w, project-home.webp 1280w" sizes="(max-width: 760px) 88vw, 640px" width="1280" height="850" alt="I-Senz Medical homepage with links to products and suppliers" fetchpriority="high"></a>
       </article>
       <article class="project internship-project" aria-labelledby="internship-title">
         <div class="project-copy">
           <p class="project-type">Internship Project</p>
-          <h3 id="internship-title"><a href="https://imosti-learnersevaluation-manila.netlify.app/">IMOSTI Manila &amp; Cavite Learner Evaluation</a></h3>
-          <p>Our internship team built this multistep form for maritime trainees at IMOSTI’s Manila and Cavite locations. Trainees can enter course details, complete a training evaluation, and submit feedback.</p>
-          <a class="text-link" href="https://imosti-learnersevaluation-manila.netlify.app/">View the Manila form</a>
+          <h3 id="internship-title"><a href="https://imosti-learnersevaluation-manila.netlify.app/">IMOSTI Learner Evaluation</a></h3>
+          <p>Our internship team built this multistep form for maritime trainees at IMOSTI’s Manila and Cavite training locations. Trainees can enter course details, complete a training evaluation, and submit feedback.</p>
+          <a class="text-link" href="https://imosti-learnersevaluation-manila.netlify.app/">View the live form</a>
           <ul class="stack" aria-label="Project technologies">
             <li>HTML5</li>
             <li>Tailwind CSS</li>
@@ -73,8 +108,8 @@
             <li>JavaScript</li>
           </ul>
         </div>
-        <a class="project-thumbnail" href="https://imosti-learnersevaluation-manila.netlify.app/" aria-label="Open the public IMOSTI Manila form">
-          <img src="imosti-thumbnail.webp" width="1280" height="850" loading="lazy" alt="IMOSTI Manila evaluation form showing its four steps and blank learner information fields">
+        <a class="project-thumbnail" href="https://imosti-learnersevaluation-manila.netlify.app/" aria-label="Open the public IMOSTI Learner Evaluation form">
+          <img src="imosti-thumbnail.webp" width="1280" height="850" loading="lazy" decoding="async" alt="IMOSTI learner evaluation form showing its four steps and blank learner information fields">
         </a>
       </article>
     </section>
@@ -82,32 +117,46 @@
     <section class="tech-strip" aria-labelledby="tech-title">
       <h2 class="section-label" id="tech-title">Tools I use</h2>
       <input type="checkbox" id="pause-tech"><label for="pause-tech">Pause animation</label>
+      <svg class="tech-sprite" aria-hidden="true" focusable="false">
+        <symbol id="tool-javascript" viewBox="0 0 128 128"><path fill="#f0db4f" d="M1.408 1.408h125.184v125.185H1.408z"/><path fill="#323330" d="M116.347 96.736c-.917-5.711-4.641-10.508-15.672-14.981c-3.832-1.761-8.104-3.022-9.377-5.926c-.452-1.69-.512-2.642-.226-3.665c.821-3.32 4.784-4.355 7.925-3.403c2.023.678 3.938 2.237 5.093 4.724c5.402-3.498 5.391-3.475 9.163-5.879c-1.381-2.141-2.118-3.129-3.022-4.045c-3.249-3.629-7.676-5.498-14.756-5.355l-3.688.477c-3.534.893-6.902 2.748-8.877 5.235c-5.926 6.724-4.236 18.492 2.975 23.335c7.104 5.332 17.54 6.545 18.873 11.531c1.297 6.104-4.486 8.08-10.234 7.378c-4.236-.881-6.592-3.034-9.139-6.949c-4.688 2.713-4.688 2.713-9.508 5.485c1.143 2.499 2.344 3.63 4.26 5.795c9.068 9.198 31.76 8.746 35.83-5.176c.165-.478 1.261-3.666.38-8.581M69.462 58.943H57.753l-.048 30.272c0 6.438.333 12.34-.714 14.149c-1.713 3.558-6.152 3.117-8.175 2.427c-2.059-1.012-3.106-2.451-4.319-4.485c-.333-.584-.583-1.036-.667-1.071l-9.52 5.83c1.583 3.249 3.915 6.069 6.902 7.901c4.462 2.678 10.459 3.499 16.731 2.059c4.082-1.189 7.604-3.652 9.448-7.401c2.666-4.915 2.094-10.864 2.07-17.444c.06-10.735.001-21.468.001-32.237"/></symbol>
+        <symbol id="tool-typescript" viewBox="0 0 32 32"><rect width="32" height="32" rx="2" fill="#3178c6"/>
+  <path fill="#fff" d="M6.5 14.5h13v2.6h-5v12h-3v-12h-5zm14.2 10.8c1.3 1 2.7 1.5 4.2 1.5 1.4 0 2.2-.5 2.2-1.5 0-.9-.7-1.4-2.4-2.1-2.6-1-4-2.3-4-4.5 0-2.7 2.1-4.4 5.1-4.4 1.5 0 2.8.3 3.8.9V18c-1.1-.8-2.4-1.2-3.7-1.2s-2.1.6-2.1 1.4c0 .9.7 1.3 2.5 2 2.7 1 4 2.3 4 4.5 0 2.9-2.1 4.6-5.4 4.6-1.6 0-3.2-.4-4.2-1.1z"/></symbol>
+        <symbol id="tool-php" viewBox="0 0 128 128"><path fill="url(#SVGC9rnueOH)" d="M0 64c0 18.593 28.654 33.667 64 33.667S128 82.593 128 64S99.345 30.333 64 30.333S0 45.407 0 64"/><path fill="#777bb3" d="M64 95.167c33.965 0 61.5-13.955 61.5-31.167c0-17.214-27.535-31.167-61.5-31.167S2.5 46.786 2.5 64c0 17.212 27.535 31.167 61.5 31.167"/><path d="M34.772 67.864c2.793 0 4.877-.515 6.196-1.53c1.306-1.006 2.207-2.747 2.68-5.175c.44-2.27.272-3.854-.5-4.71c-.788-.874-2.493-1.317-5.067-1.317h-4.464l-2.473 12.732zM20.173 83.547a.694.694 0 0 1-.68-.828l6.557-33.738a.695.695 0 0 1 .68-.561h14.134c4.442 0 7.748 1.206 9.827 3.585c2.088 2.39 2.734 5.734 1.917 9.935c-.333 1.711-.905 3.3-1.7 4.724a15.8 15.8 0 0 1-3.128 3.92c-1.531 1.432-3.264 2.472-5.147 3.083c-1.852.604-4.232.91-7.07.91h-5.724l-1.634 8.408a.695.695 0 0 1-.682.562z"/><path fill="#fff" d="M34.19 55.826h3.891c3.107 0 4.186.682 4.553 1.089c.607.674.723 2.097.331 4.112c-.439 2.257-1.253 3.858-2.42 4.756c-1.194.92-3.138 1.386-5.773 1.386h-2.786zm6.674-8.1H26.731a1.39 1.39 0 0 0-1.364 1.123L18.81 82.588a1.39 1.39 0 0 0 1.363 1.653h7.35a1.39 1.39 0 0 0 1.363-1.124l1.525-7.846h5.151c2.912 0 5.364-.318 7.287-.944c1.977-.642 3.796-1.731 5.406-3.237a16.5 16.5 0 0 0 3.259-4.087c.831-1.487 1.429-3.147 1.775-4.931c.86-4.423.161-7.964-2.076-10.524c-2.216-2.537-5.698-3.823-10.349-3.823zM30.301 68.557h4.471q4.445.001 6.62-1.675q2.175-1.674 2.938-5.591q.728-3.762-.665-5.308q-1.395-1.546-5.584-1.546h-5.036l-2.743 14.12m10.563-19.445q6.378 0 9.303 3.348t1.76 9.346q-.482 2.472-1.625 4.518q-1.145 2.048-2.991 3.747q-2.2 2.06-4.892 2.935q-2.691.876-6.857.875h-6.296l-1.743 8.97h-7.35l6.558-33.739z"/><path d="M69.459 74.577a.694.694 0 0 1-.682-.827l2.9-14.928c.277-1.42.209-2.438-.19-2.87c-.245-.263-.979-.704-3.15-.704h-5.256l-3.646 18.768a.695.695 0 0 1-.683.56h-7.29a.695.695 0 0 1-.683-.826l6.558-33.739a.695.695 0 0 1 .682-.561h7.29a.695.695 0 0 1 .683.826L64.41 48.42h5.653c4.307 0 7.227.758 8.928 2.321c1.733 1.593 2.275 4.14 1.608 7.573l-3.051 15.702a.695.695 0 0 1-.682.56z"/><path fill="#fff" d="M65.31 38.755h-7.291a1.39 1.39 0 0 0-1.364 1.124l-6.557 33.738a1.39 1.39 0 0 0 1.363 1.654h7.291a1.39 1.39 0 0 0 1.364-1.124l3.537-18.205h4.682c2.168 0 2.624.463 2.641.484c.132.14.305.795.019 2.264l-2.9 14.927a1.39 1.39 0 0 0 1.364 1.654h7.408a1.39 1.39 0 0 0 1.363-1.124l3.051-15.7c.715-3.686.103-6.45-1.82-8.217c-1.836-1.686-4.91-2.505-9.398-2.505h-4.81l1.421-7.315a1.39 1.39 0 0 0-1.364-1.655m0 1.39l-1.743 8.968h6.496q6.131 0 8.457 2.14q2.328 2.138 1.398 6.93l-3.052 15.699h-7.407l2.901-14.928q.495-2.547-.365-3.474q-.86-.926-3.658-.926h-5.829l-3.756 19.327H51.46l6.558-33.739h7.292z"/><path d="M92.136 67.864c2.793 0 4.878-.515 6.198-1.53c1.304-1.006 2.206-2.747 2.679-5.175c.44-2.27.273-3.854-.5-4.71c-.788-.874-2.493-1.317-5.067-1.317h-4.463l-2.475 12.732zM77.54 83.547a.694.694 0 0 1-.682-.828l6.557-33.738a.695.695 0 0 1 .682-.561H98.23c4.442 0 7.748 1.206 9.826 3.585c2.089 2.39 2.734 5.734 1.917 9.935a15.9 15.9 0 0 1-1.699 4.724a15.8 15.8 0 0 1-3.128 3.92c-1.53 1.432-3.265 2.472-5.147 3.083c-1.852.604-4.232.91-7.071.91h-5.723l-1.633 8.408a.695.695 0 0 1-.683.562z"/><path fill="#fff" d="M91.555 55.826h3.891c3.107 0 4.186.682 4.552 1.089c.61.674.724 2.097.333 4.112c-.44 2.257-1.254 3.858-2.421 4.756c-1.195.92-3.139 1.386-5.773 1.386h-2.786zm6.674-8.1H84.096a1.39 1.39 0 0 0-1.363 1.123l-6.558 33.739a1.39 1.39 0 0 0 1.364 1.653h7.35a1.39 1.39 0 0 0 1.363-1.124l1.525-7.846h5.15c2.911 0 5.364-.318 7.286-.944c1.978-.642 3.797-1.731 5.408-3.238a16.5 16.5 0 0 0 3.258-4.086c.832-1.487 1.428-3.147 1.775-4.931c.86-4.423.162-7.964-2.076-10.524c-2.216-2.537-5.697-3.823-10.35-3.823zM87.666 68.557h4.47q4.445.001 6.622-1.675q2.175-1.674 2.936-5.591q.731-3.762-.665-5.308t-5.583-1.546h-5.035Zm10.563-19.445q6.378 0 9.303 3.348t1.759 9.346q-.48 2.472-1.624 4.518q-1.144 2.048-2.992 3.747q-2.2 2.06-4.892 2.935q-2.69.876-6.856.875h-6.295l-1.745 8.97h-7.35l6.558-33.739h14.133"/><defs><radialGradient id="SVGC9rnueOH" cx="0" cy="0" r="1" gradientTransform="translate(38.426 42.169)scale(84.04136)" gradientUnits="userSpaceOnUse"><stop stop-color="#aeb2d5"/><stop offset=".3" stop-color="#aeb2d5"/><stop offset=".75" stop-color="#484c89"/><stop offset="1" stop-color="#484c89"/></radialGradient></defs></symbol>
+        <symbol id="tool-sql" viewBox="0 0 24 24"><g fill="none" stroke="#8de2c2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></g></symbol>
+        <symbol id="tool-excel" viewBox="0 0 32 32"><defs><linearGradient id="SVGSuUii0pt" x1="4.494" x2="13.832" y1="-2092.086" y2="-2075.914" gradientTransform="translate(0 2100)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#18884f"/><stop offset=".5" stop-color="#117e43"/><stop offset="1" stop-color="#0b6631"/></linearGradient></defs><path fill="#185c37" d="M19.581 15.35L8.512 13.4v14.409A1.19 1.19 0 0 0 9.705 29h19.1A1.19 1.19 0 0 0 30 27.809V22.5Z"/><path fill="#21a366" d="M19.581 3H9.705a1.19 1.19 0 0 0-1.193 1.191V9.5L19.581 16l5.861 1.95L30 16V9.5Z"/><path fill="#107c41" d="M8.512 9.5h11.069V16H8.512Z"/><path d="M16.434 8.2H8.512v16.25h7.922a1.2 1.2 0 0 0 1.194-1.191V9.391A1.2 1.2 0 0 0 16.434 8.2" opacity=".1"/><path d="M15.783 8.85H8.512V25.1h7.271a1.2 1.2 0 0 0 1.194-1.191V10.041a1.2 1.2 0 0 0-1.194-1.191" opacity=".2"/><path d="M15.783 8.85H8.512V23.8h7.271a1.2 1.2 0 0 0 1.194-1.191V10.041a1.2 1.2 0 0 0-1.194-1.191" opacity=".2"/><path d="M15.132 8.85h-6.62V23.8h6.62a1.2 1.2 0 0 0 1.194-1.191V10.041a1.2 1.2 0 0 0-1.194-1.191" opacity=".2"/><path fill="url(#SVGSuUii0pt)" d="M3.194 8.85h11.938a1.193 1.193 0 0 1 1.194 1.191v11.918a1.193 1.193 0 0 1-1.194 1.191H3.194A1.19 1.19 0 0 1 2 21.959V10.041A1.19 1.19 0 0 1 3.194 8.85"/><path fill="#fff" d="m5.7 19.873l2.511-3.884l-2.3-3.862h1.847L9.013 14.6c.116.234.2.408.238.524h.017q.123-.281.26-.546l1.342-2.447h1.7l-2.359 3.84l2.419 3.905h-1.809l-1.45-2.711A2.4 2.4 0 0 1 9.2 16.8h-.024a1.7 1.7 0 0 1-.168.351l-1.493 2.722Z"/><path fill="#33c481" d="M28.806 3h-9.225v6.5H30V4.191A1.19 1.19 0 0 0 28.806 3"/><path fill="#107c41" d="M19.581 16H30v6.5H19.581Z"/></symbol>
+        <symbol id="tool-spreadsheets" viewBox="0 0 24 24"><g fill="none" stroke="#8de2c2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><path d="M3 9h18M3 15h18M9 9v12m6-12v12"/></g></symbol>
+        <symbol id="tool-laravel" viewBox="0 0 128 128"><path fill="#f0513f" d="M27.271.11c-.2.078-5.82 3.28-12.487 7.112c-8.078 4.644-12.227 7.09-12.449 7.32c-.19.225-.34.482-.438.76c-.167.564-.179 82.985-.01 83.578c.061.23.26.568.44.754c.436.46 48.664 28.19 49.25 28.324c.272.065.577.054.88-.03c.658-.165 48.76-27.834 49.188-28.286c.175-.195.375-.532.44-.761c.084-.273.115-4.58.115-13.655v-13.26l11.726-6.735c11.056-6.357 11.733-6.755 12.017-7.191l.29-.47V43.287c0-15.548.03-14.673-.585-15.235c-.165-.146-5.798-3.433-12.53-7.31L100.89 13.71h-1.359l-11.963 6.87c-6.586 3.788-12.184 7.027-12.457 7.203c-.272.18-.597.512-.73.753l-.242.417l-.054 13.455l-.048 13.46l-9.879 5.69c-5.434 3.124-9.957 5.71-10.053 5.734c-.175.049-.187-1.232-.187-25.966V15.293l-.26-.447c-.326-.545 1.136.324-13.544-8.114C27.803-.348 28.098-.2 27.27.11zm11.317 10.307c5.15 2.955 9.364 5.4 9.364 5.43c0 .031-4.516 2.641-10.035 5.813l-10.041 5.765l-10.023-5.764c-5.507-3.173-10.02-5.783-10.02-5.814s4.505-2.64 10.013-5.805l9.999-5.752l.69.376q5.036 2.86 10.053 5.751m71.668 13.261c5.422 3.122 9.908 5.702 9.95 5.744c.114.103-19.774 11.535-20.046 11.523c-.272-.008-19.915-11.335-19.907-11.473c.01-.157 19.773-11.527 19.973-11.496c.091.022 4.607 2.59 10.03 5.702M16.3 25.328l9.558 5.503l.055 27.247l.05 27.252l.233.368c.122.194.352.459.52.581c.158.115 5.477 3.146 11.818 6.724l11.52 6.506v11.527c0 6.326-.043 11.516-.097 11.516c-.041 0-10-5.699-22.124-12.676L5.793 97.201l-.03-38.966l-.019-38.954l.49.271c.283.15 4.807 2.748 10.065 5.775zm33.754 19.18v25.109l-.387.253c-.525.332-19.667 11.335-19.732 11.335c-.03 0-.054-11.336-.054-25.193l.012-25.182l10-5.752c5.499-3.165 10.034-5.733 10.088-5.714c.039.024.073 11.34.073 25.144m38.15-5.775l10.023 5.763V55.92c0 10.838-.011 11.42-.176 11.357c-.107-.041-4.642-2.64-10.083-5.774l-9.91-5.69v-11.42c0-6.287.032-11.424.062-11.424c.043 0 4.577 2.592 10.084 5.764m34.164 5.587c0 6.254-.042 11.412-.084 11.462c-.072.115-19.896 11.538-20.022 11.538c-.031 0-.062-5.135-.062-11.423v-11.42l10-5.756c5.507-3.16 10.042-5.752 10.084-5.752c.053 0 .084 5.105.084 11.351M95.993 70.933L52.005 96.04L32.056 84.693S76 59.277 76.176 59.343zm2.215 14.827l-.034 11.442l-22.028 12.676c-12.12 6.976-22.082 12.675-22.132 12.675c-.053 0-.095-4.658-.095-11.516V99.51l22.08-12.592c12.132-6.923 22.101-12.59 22.154-12.602c.043 0 .062 5.148.054 11.443z"/></symbol>
+        <symbol id="tool-react" viewBox="0 0 128 128"><g fill="#61dafb"><circle cx="64" cy="64" r="11.4"/><path d="M107.3 45.2c-2.2-.8-4.5-1.6-6.9-2.3c.6-2.4 1.1-4.8 1.5-7.1c2.1-13.2-.2-22.5-6.6-26.1c-1.9-1.1-4-1.6-6.4-1.6c-7 0-15.9 5.2-24.9 13.9c-9-8.7-17.9-13.9-24.9-13.9c-2.4 0-4.5.5-6.4 1.6c-6.4 3.7-8.7 13-6.6 26.1c.4 2.3.9 4.7 1.5 7.1c-2.4.7-4.7 1.4-6.9 2.3C8.2 50 1.4 56.6 1.4 64s6.9 14 19.3 18.8c2.2.8 4.5 1.6 6.9 2.3c-.6 2.4-1.1 4.8-1.5 7.1c-2.1 13.2.2 22.5 6.6 26.1c1.9 1.1 4 1.6 6.4 1.6c7.1 0 16-5.2 24.9-13.9c9 8.7 17.9 13.9 24.9 13.9c2.4 0 4.5-.5 6.4-1.6c6.4-3.7 8.7-13 6.6-26.1c-.4-2.3-.9-4.7-1.5-7.1c2.4-.7 4.7-1.4 6.9-2.3c12.5-4.8 19.3-11.4 19.3-18.8s-6.8-14-19.3-18.8M92.5 14.7c4.1 2.4 5.5 9.8 3.8 20.3c-.3 2.1-.8 4.3-1.4 6.6c-5.2-1.2-10.7-2-16.5-2.5c-3.4-4.8-6.9-9.1-10.4-13c7.4-7.3 14.9-12.3 21-12.3c1.3 0 2.5.3 3.5.9M81.3 74c-1.8 3.2-3.9 6.4-6.1 9.6c-3.7.3-7.4.4-11.2.4c-3.9 0-7.6-.1-11.2-.4q-3.3-4.8-6-9.6c-1.9-3.3-3.7-6.7-5.3-10c1.6-3.3 3.4-6.7 5.3-10c1.8-3.2 3.9-6.4 6.1-9.6c3.7-.3 7.4-.4 11.2-.4c3.9 0 7.6.1 11.2.4q3.3 4.8 6 9.6c1.9 3.3 3.7 6.7 5.3 10c-1.7 3.3-3.4 6.6-5.3 10m8.3-3.3c1.5 3.5 2.7 6.9 3.8 10.3c-3.4.8-7 1.4-10.8 1.9c1.2-1.9 2.5-3.9 3.6-6c1.2-2.1 2.3-4.2 3.4-6.2M64 97.8c-2.4-2.6-4.7-5.4-6.9-8.3c2.3.1 4.6.2 6.9.2s4.6-.1 6.9-.2c-2.2 2.9-4.5 5.7-6.9 8.3m-18.6-15c-3.8-.5-7.4-1.1-10.8-1.9c1.1-3.3 2.3-6.8 3.8-10.3c1.1 2 2.2 4.1 3.4 6.1c1.2 2.2 2.4 4.1 3.6 6.1m-7-25.5c-1.5-3.5-2.7-6.9-3.8-10.3c3.4-.8 7-1.4 10.8-1.9c-1.2 1.9-2.5 3.9-3.6 6c-1.2 2.1-2.3 4.2-3.4 6.2M64 30.2c2.4 2.6 4.7 5.4 6.9 8.3c-2.3-.1-4.6-.2-6.9-.2s-4.6.1-6.9.2c2.2-2.9 4.5-5.7 6.9-8.3m22.2 21l-3.6-6c3.8.5 7.4 1.1 10.8 1.9c-1.1 3.3-2.3 6.8-3.8 10.3c-1.1-2.1-2.2-4.2-3.4-6.2M31.7 35c-1.7-10.5-.3-17.9 3.8-20.3c1-.6 2.2-.9 3.5-.9c6 0 13.5 4.9 21 12.3c-3.5 3.8-7 8.2-10.4 13c-5.8.5-11.3 1.4-16.5 2.5c-.6-2.3-1-4.5-1.4-6.6M7 64c0-4.7 5.7-9.7 15.7-13.4c2-.8 4.2-1.5 6.4-2.1c1.6 5 3.6 10.3 6 15.6c-2.4 5.3-4.5 10.5-6 15.5C15.3 75.6 7 69.6 7 64m28.5 49.3c-4.1-2.4-5.5-9.8-3.8-20.3c.3-2.1.8-4.3 1.4-6.6c5.2 1.2 10.7 2 16.5 2.5c3.4 4.8 6.9 9.1 10.4 13c-7.4 7.3-14.9 12.3-21 12.3c-1.3 0-2.5-.3-3.5-.9M96.3 93c1.7 10.5.3 17.9-3.8 20.3c-1 .6-2.2.9-3.5.9c-6 0-13.5-4.9-21-12.3c3.5-3.8 7-8.2 10.4-13c5.8-.5 11.3-1.4 16.5-2.5c.6 2.3 1 4.5 1.4 6.6m9-15.6c-2 .8-4.2 1.5-6.4 2.1c-1.6-5-3.6-10.3-6-15.6c2.4-5.3 4.5-10.5 6-15.5c13.8 4 22.1 10 22.1 15.6c0 4.7-5.8 9.7-15.7 13.4"/></g></symbol>
+        <symbol id="tool-supabase" viewBox="0 0 128 128"><defs><linearGradient id="SVG7pxEXcwp" x1="53.974" x2="94.163" y1="54.974" y2="71.829" gradientTransform="translate(29.387 60.096)scale(1.1436)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#249361"/><stop offset="1" stop-color="#3ecf8e"/></linearGradient><linearGradient id="SVGwe4qUjnW" x1="36.156" x2="54.484" y1="30.578" y2="65.081" gradientTransform="translate(29.387 60.096)scale(1.1436)" gradientUnits="userSpaceOnUse"><stop offset="0"/><stop offset="1" stop-opacity="0"/></linearGradient></defs><path fill="url(#SVG7pxEXcwp)" d="M102.24 186.21c-3.267 4.117-9.904 1.862-9.977-3.397l-1.156-76.906h51.715c9.365 0 14.587 10.817 8.763 18.149z" transform="translate(-27.722 -60.338)"/><path fill="url(#SVGwe4qUjnW)" fill-opacity=".2" d="M102.24 186.21c-3.267 4.117-9.904 1.862-9.977-3.397l-1.156-76.906h51.715c9.365 0 14.587 10.817 8.763 18.149z" transform="translate(-27.722 -60.338)"/><path fill="#3ecf8e" d="M53.484 2.128c3.267-4.117 9.905-1.862 9.977 3.396l.508 76.907H12.902c-9.365 0-14.587-10.817-8.764-18.149z"/></symbol>
+        <symbol id="tool-tailwind-css" viewBox="0 0 128 128"><path fill="#38bdf8" d="M64.004 25.602c-17.067 0-27.73 8.53-32 25.597c6.398-8.531 13.867-11.73 22.398-9.597c4.871 1.214 8.352 4.746 12.207 8.66C72.883 56.629 80.145 64 96.004 64c17.066 0 27.73-8.531 32-25.602q-9.6 12.803-22.399 9.602c-4.87-1.215-8.347-4.746-12.207-8.66c-6.27-6.367-13.53-13.738-29.394-13.738M32.004 64c-17.066 0-27.73 8.531-32 25.602Q9.603 76.799 22.402 80c4.871 1.215 8.352 4.746 12.207 8.66c6.274 6.367 13.536 13.738 29.395 13.738c17.066 0 27.73-8.53 32-25.597q-9.6 12.797-22.399 9.597c-4.87-1.214-8.347-4.746-12.207-8.66C55.128 71.371 47.868 64 32.004 64m0 0"/></symbol>
+        <symbol id="tool-html5" viewBox="0 0 128 128"><path fill="#e44d26" d="M19.037 113.876L9.032 1.661h109.936l-10.016 112.198l-45.019 12.48z"/><path fill="#f16529" d="m64 116.8l36.378-10.086l8.559-95.878H64z"/><path fill="#ebebeb" d="M64 52.455H45.788L44.53 38.361H64V24.599H29.489l.33 3.692l3.382 37.927H64zm0 35.743l-.061.017l-15.327-4.14l-.979-10.975H33.816l1.928 21.609l28.193 7.826l.063-.017z"/><path fill="#fff" d="M63.952 52.455v13.763h16.947l-1.597 17.849l-15.35 4.143v14.319l28.215-7.82l.207-2.325l3.234-36.233l.335-3.696h-3.708zm0-27.856v13.762h33.244l.276-3.092l.628-6.978l.329-3.692z"/></symbol>
+      </svg>
       <div class="tech-window"><div class="tech-track">
         <ul class="tech-row" role="list">
-          <li><img src="tool-icons/javascript.svg" width="22" height="22" alt="">JavaScript</li>
-          <li><img src="tool-icons/typescript.svg" width="22" height="22" alt="">TypeScript</li>
-          <li><img src="tool-icons/php.svg" width="22" height="22" alt="">PHP</li>
-          <li><img src="tool-icons/sql.svg" width="22" height="22" alt="">SQL</li>
-          <li><img src="tool-icons/excel.svg" width="22" height="22" alt="">Excel</li>
-          <li><img src="tool-icons/spreadsheets.svg" width="22" height="22" alt="">Spreadsheets</li>
-          <li><img src="tool-icons/laravel.svg" width="22" height="22" alt="">Laravel</li>
-          <li><img src="tool-icons/react.svg" width="22" height="22" alt="">React</li>
-          <li><img src="tool-icons/supabase.svg" width="22" height="22" alt="">Supabase</li>
-          <li><img src="tool-icons/tailwind-css.svg" width="22" height="22" alt="">Tailwind CSS</li>
-          <li><img src="tool-icons/html5.svg" width="22" height="22" alt="">HTML5</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-javascript"></use></svg>JavaScript</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-typescript"></use></svg>TypeScript</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-php"></use></svg>PHP</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-sql"></use></svg>SQL</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-excel"></use></svg>Excel</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-spreadsheets"></use></svg>Spreadsheets</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-laravel"></use></svg>Laravel</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-react"></use></svg>React</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-supabase"></use></svg>Supabase</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-tailwind-css"></use></svg>Tailwind CSS</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-html5"></use></svg>HTML5</li>
         </ul>
         <ul class="tech-row" aria-hidden="true">
-          <li><img src="tool-icons/javascript.svg" width="22" height="22" alt="">JavaScript</li>
-          <li><img src="tool-icons/typescript.svg" width="22" height="22" alt="">TypeScript</li>
-          <li><img src="tool-icons/php.svg" width="22" height="22" alt="">PHP</li>
-          <li><img src="tool-icons/sql.svg" width="22" height="22" alt="">SQL</li>
-          <li><img src="tool-icons/excel.svg" width="22" height="22" alt="">Excel</li>
-          <li><img src="tool-icons/spreadsheets.svg" width="22" height="22" alt="">Spreadsheets</li>
-          <li><img src="tool-icons/laravel.svg" width="22" height="22" alt="">Laravel</li>
-          <li><img src="tool-icons/react.svg" width="22" height="22" alt="">React</li>
-          <li><img src="tool-icons/supabase.svg" width="22" height="22" alt="">Supabase</li>
-          <li><img src="tool-icons/tailwind-css.svg" width="22" height="22" alt="">Tailwind CSS</li>
-          <li><img src="tool-icons/html5.svg" width="22" height="22" alt="">HTML5</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-javascript"></use></svg>JavaScript</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-typescript"></use></svg>TypeScript</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-php"></use></svg>PHP</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-sql"></use></svg>SQL</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-excel"></use></svg>Excel</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-spreadsheets"></use></svg>Spreadsheets</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-laravel"></use></svg>Laravel</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-react"></use></svg>React</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-supabase"></use></svg>Supabase</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-tailwind-css"></use></svg>Tailwind CSS</li>
+          <li><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tool-html5"></use></svg>HTML5</li>
         </ul>
       </div></div>
     </section>
@@ -126,7 +175,7 @@
     </section>
 
     <section class="certificates" aria-labelledby="credential-title">
-        <h3 id="credential-title">Cisco Networking Academy Certificates</h3>
+        <h2 id="credential-title">Cisco Networking Academy Certificates</h2>
         <ul class="certificate-grid">
           <li>
             <a href="it-customer-support-basics.pdf">
@@ -143,7 +192,10 @@
         </ul>
       </section>
     <section class="contact" id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title">Get in touch</h2>
+      <div class="contact-copy">
+        <h2 id="contact-title">Get in touch</h2>
+        <p class="availability">Currently available for freelance and full-time opportunities.</p>
+      </div>
       <div class="contact-links">
         <a href="mailto:ebuenga.rolando2003@gmail.com"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#4285f4" d="M1 7v12h4V9z"/><path fill="#34a853" d="M19 9v10h4V7z"/><path fill="#ea4335" d="M5 5l7 5 7-5v5l-7 5-7-5z"/><path fill="#c5221f" d="M1 6a2 2 0 0 1 3-2l1 1v5L1 7z"/><path fill="#fbbc04" d="M23 6a2 2 0 0 0-3-2l-1 1v5l4-3z"/></svg> Email me</a>
         <a href="https://github.com/rolandoisenzmedical"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.8-1.33-3.8-1.33-.5-1.3-1.24-1.64-1.24-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.29-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.29-.5-1.43.11-2.98 0 0 .95-.3 3.09 1.15a10.74 10.74 0 0 1 5.63 0c2.15-1.45 3.08-1.15 3.08-1.15.62 1.55.24 2.69.12 2.98.72.79 1.16 1.79 1.16 3.02 0 4.32-2.64 5.27-5.15 5.55.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.25 11.25 0 0 0 12 .75Z"/></svg> GitHub</a>
