@@ -11,6 +11,7 @@ a self-hosted tech-stack marquee, certificates, and contact links.
 | --- | --- |
 | `index.html` | Home page: intro, featured work, tools, about, certificates, contact |
 | `i-senz-medical.html` | I-Senz Medical catalog case study |
+| `operations-dashboard.html` | KPI & Operations Dashboard case study |
 | `404.html` | Branded not-found page for GitHub Pages |
 | `style.css` | All styles (self-hosted fonts, no build step) |
 | `scroll-reveal.js` | Optional scroll-reveal enhancement (content stays visible without it) |

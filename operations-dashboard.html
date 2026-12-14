@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; script-src 'self'; object-src 'none'; form-action 'none'; img-src 'self'; media-src 'self'; style-src 'self'; font-src 'self'; manifest-src 'self'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#111419">
+  <meta name="author" content="Rolando III Ebuenga">
+  <meta name="description" content="A supply chain case study on building a warehouse KPI and operations dashboard: Power Query data cleaning, a repeatable KPI model, and interactive data visualization for employee productivity.">
+  <title>KPI &amp; Operations Dashboard | Rolando III Ebuenga</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="KPI &amp; Operations Dashboard | Rolando III Ebuenga">
+  <meta property="og:description" content="A warehouse KPI and operations dashboard built with Power Query data cleaning and interactive data visualization for supply chain teams.">
+  <meta property="og:url" content="https://rolandoisenzmedical.github.io/Portfolio/operations-dashboard.html">
+  <meta property="og:image" content="https://rolandoisenzmedical.github.io/Portfolio/portfolio-social.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="KPI and Operations Dashboard case study by Rolando III Ebuenga">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://rolandoisenzmedical.github.io/Portfolio/operations-dashboard.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preload" href="fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="style.css?v=df1018ea8d">
+  <script src="scroll-reveal.js" defer></script>
+</head>
+<body class="case-page">
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="site-header frame">
+    <a class="brand" href="index.html" aria-label="Rolando III Ebuenga, home">re<span>.</span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html#work">Work</a>
+      <a href="index.html#about">About</a>
+      <a href="#contact">Contact</a>
+      <button class="theme-toggle" type="button" aria-label="Light mode" aria-pressed="false" hidden>
+        <svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4m11.2-11.2L19 5"/>
+        </svg>
+        <svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20.8 14.2A9 9 0 0 1 9.8 3.2a9 9 0 1 0 11 11Z"/>
+        </svg>
+      </button>
+    </nav>
+  </header>
+  <main id="main" class="frame" tabindex="-1">
+    <section class="case-hero" aria-labelledby="case-title">
+      <a href="index.html#work" class="back">← Back to work</a>
+      <p class="role">Supply chain analytics case study</p>
+      <h1 id="case-title">KPI &amp; Operations Dashboard<span>.</span></h1>
+      <p class="case-intro">I cleaned two years of warehouse delivery records in Power Query, then built a dashboard that reports employee productivity KPIs and package volumes in one interactive view.</p>
+      <dl class="facts">
+        <div><dt>My role</dt><dd>Data cleaning, KPI modelling, dashboard design</dd></div>
+        <div><dt>Domain</dt><dd>Supply chain, warehouse operations</dd></div>
+        <div><dt>Tools</dt><dd>Power Query, Google Sheets</dd></div>
+        <div><dt>Scope</dt><dd>Employee KPIs, slicers, trend charts</dd></div>
+      </dl>
+      <p class="case-note">The dashboard uses entirely synthetic data. A view-only copy and a short slicer demo are included below.</p>
+    </section>
+
+    <section class="project-gallery dashboard-gallery" aria-labelledby="overview-title">
+      <h2 id="overview-title">Executive overview</h2>
+      <figure class="dashboard-shot">
+        <img src="operations-dashboard.webp" srcset="operations-dashboard-960.webp 960w, operations-dashboard.webp 1600w" sizes="(max-width: 760px) 92vw, 780px" width="1600" height="1320" loading="eager" decoding="async" alt="KPI and Operations Dashboard showing four KPI cards, four slicers, employee productivity comparison, work role and package distribution, and delivery trend charts">
+        <figcaption>The full dashboard combines four KPI cards, four slicers, employee productivity comparisons, and monthly, yearly, and daily views in one screen.</figcaption>
+      </figure>
+    </section>
+
+    <div class="case-content">
+      <section class="case-section">
+        <h2>The problem</h2>
+        <p>Warehouse records were stored transaction by transaction, so the questions that matter were hard to answer: who is producing the most, where output drops, and whether workload is spread fairly. Rebuilding those answers by hand meant repeating the same cleanup and risking numbers that disagreed with each other.</p>
+        <p>Before any of that, the records needed cleaning. Duplicate delivery receipts, inconsistent employee names, and package and item rows mixed into the same list all had to be straightened out first.</p>
+      </section>
+      <section class="case-section">
+        <h2>What I built</h2>
+        <p>A KPI and operations dashboard with one job: identify the patterns, strengths, and weak points in warehouse employee productivity. I started with the data layer in Power Query, then built the views on top of it.</p>
+        <ul class="case-list">
+          <li>Power Query steps that remove duplicate receipts and standardize employee names, dates, and text</li>
+          <li>Package-level and item-level rows separated so each can be counted correctly</li>
+          <li>Four KPI cards for delivery receipts, packages, receipts per package, and personnel on shift</li>
+          <li>Four slicers for year, employee, work type, and package type</li>
+          <li>Employee productivity comparison plus work role and package distributions</li>
+          <li>Monthly, yearly, and daily trend views for volume and packaging</li>
+        </ul>
+      </section>
+      <section class="case-section">
+        <h2>How it works</h2>
+        <p>Source records go through a documented Power Query pipeline and land in one tidy model instead of being patched in place. The KPI cards and charts read from that model, so a slicer change or a data refresh updates the whole view at once, and every number on the screen traces back to the same cleaned source.</p>
+      </section>
+      <section class="case-section">
+        <h2>Outcome</h2>
+        <p>Performance can now be reviewed by employee, period, work type, and package type without rebuilding a report. Cleaning is repeatable, so new records flow into the same model, and the dashboard makes the strongest and weakest performers, the recurring patterns, and the periods that need attention visible at a glance.</p>
+      </section>
+      <section class="case-section">
+        <h2>Slicer demo</h2>
+        <div class="case-body">
+          <p>The short clip below shows the slicers changing the KPI cards and charts in real time.</p>
+        </div>
+        <figure class="video-figure">
+          <video controls preload="metadata" playsinline width="1312" height="1080" poster="operations-dashboard-poster.webp" aria-describedby="demo-description">
+            <source src="operations-dashboard-demo.webm" type="video/webm">
+            <source src="operations-dashboard-demo.mp4" type="video/mp4">
+            <p>Your browser cannot play the video. <a href="operations-dashboard-demo.mp4">Download the slicer demo (MP4)</a>.</p>
+          </video>
+          <figcaption id="demo-description">The demo selects different periods and segments; the KPI values, personnel comparison, and distribution charts update after each selection.</figcaption>
+        </figure>
+      </section>
+      <section class="case-section">
+        <h2>Interactive demo</h2>
+        <div class="case-body">
+          <p>The view-only spreadsheet contains the same dashboard and synthetic records, so you can try the slicers and see the same patterns for yourself.</p>
+          <p><a class="demo-link" href="https://docs.google.com/spreadsheets/d/1cX14TiUVC-rGn7fZFm-fRAM4PpXl9CbkmNkzq3vVFc8/edit?usp=sharing" target="_blank" rel="noopener">Open the view-only dashboard <span aria-hidden="true">↗</span></a></p>
+        </div>
+      </section>
+      <aside class="disclosure" aria-labelledby="disclosure-title">
+        <h2 id="disclosure-title">Data disclosure</h2>
+        <p>All data presented is fictional and generated for demonstration purposes to protect company confidentiality.</p>
+      </aside>
+    </div>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-copy">
+        <h2 id="contact-title">Get in touch</h2>
+        <p class="availability">Currently available for freelance and full-time opportunities.</p>
+      </div>
+      <div class="contact-links">
+        <a href="mailto:ebuenga.rolando2003@gmail.com"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#4285f4" d="M1 7v12h4V9z"/><path fill="#34a853" d="M19 9v10h4V7z"/><path fill="#ea4335" d="M5 5l7 5 7-5v5l-7 5-7-5z"/><path fill="#c5221f" d="M1 6a2 2 0 0 1 3-2l1 1v5L1 7z"/><path fill="#fbbc04" d="M23 6a2 2 0 0 0-3-2l-1 1v5l4-3z"/></svg> Email me</a>
+        <a href="https://github.com/rolandoisenzmedical"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.8-1.33-3.8-1.33-.5-1.3-1.24-1.64-1.24-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.29-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.29-.5-1.43.11-2.98 0 0 .95-.3 3.09 1.15a10.74 10.74 0 0 1 5.63 0c2.15-1.45 3.08-1.15 3.08-1.15.62 1.55.24 2.69.12 2.98.72.79 1.16 1.79 1.16 3.02 0 4.32-2.64 5.27-5.15 5.55.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.25 11.25 0 0 0 12 .75Z"/></svg> GitHub</a>
+        <a href="https://ph.linkedin.com/in/rolando-iii-ebuenga-747231304"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="1" y="1" width="22" height="22" rx="4" fill="#78bfff"/><path fill="#111419" d="M5 9h3v10H5zm1.5-4a1.6 1.6 0 1 0 0 3.2 1.6 1.6 0 0 0 0-3.2zM10 9h3v1.3a3.4 3.4 0 0 1 2.9-1.5c2.5 0 3.6 1.5 3.6 4V19h-3v-5.8c0-1.2-.5-1.9-1.6-1.9s-1.9.8-1.9 2V19h-3z"/></svg> LinkedIn</a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer-shell">
+    <div class="frame footer">
+      <span>© 2026 Rolando III Ebuenga</span>
+    </div>
+  </footer>
+</body>
+</html>

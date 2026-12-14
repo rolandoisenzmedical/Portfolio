@@ -6,7 +6,7 @@ import path from "node:path";
 import crypto from "node:crypto";
 
 const ROOT = process.cwd();
-const PAGES = ["index.html", "i-senz-medical.html", "404.html"];
+const PAGES = ["index.html", "i-senz-medical.html", "operations-dashboard.html", "404.html"];
 const MEDIA = new Set([".webp", ".png", ".jpg", ".jpeg", ".svg", ".pdf"]);
 const errors = [];
 const notes = [];
@@ -87,7 +87,7 @@ for (const page of PAGES) {
   }
 
   // Internal links and assets.
-  for (const match of html.matchAll(/\s(?:href|src)="([^"]+)"/g)) {
+  for (const match of html.matchAll(/\s(?:href|src|poster)="([^"]+)"/g)) {
     const target = resolveRef(match[1], label);
     if (!target) continue;
     if (!exists(target)) fail(`${label}: broken reference ${match[1]}`);
