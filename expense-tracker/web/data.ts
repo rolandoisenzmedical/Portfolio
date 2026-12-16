@@ -1,5 +1,5 @@
 import { categoryNames, dateKey, validDate } from "./model";
-import type { Dashboard, Period } from "./model";
+import type { Dashboard, Period, Transaction } from "./model";
 import { emptyLedger, seed } from "./sample-data";
 
 const demoKey = "portfolio-spending-ledger-v1";
@@ -41,11 +41,11 @@ export function readBackup(text: string): Dashboard {
   }
 
   const ids = new Set<string>();
-  const transactions = data.transactions.map((item) => {
+  const transactions = data.transactions.map((item: Partial<Transaction> | null) => {
     if (typeof item?.id !== "string" || !item.id || ids.has(item.id)
       || typeof item.date !== "string" || !validDate(item.date)
       || typeof item.description !== "string" || !item.description.trim() || item.description.length > 120
-      || !validAmount(item.amount) || item.amount === 0 || !categoryNames.includes(item.category)) {
+      || !validAmount(item.amount) || item.amount === 0 || !categoryNames.includes(item.category as string)) {
       throw new Error("The backup contains an invalid or repeated transaction.");
     }
     ids.add(item.id);
@@ -54,7 +54,7 @@ export function readBackup(text: string): Dashboard {
   });
 
   const categories = categoryNames.map((name) => {
-    const matches = data.categories.filter((row) => row?.name === name);
+    const matches = data.categories.filter((row: { name?: string } | null) => row?.name === name);
     const budget = matches[0];
     if (matches.length !== 1 || !validAmount(budget.weekly_budget) || budget.weekly_budget < 0
       || !validAmount(budget.monthly_budget) || budget.monthly_budget < 0) {
