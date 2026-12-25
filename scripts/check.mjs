@@ -6,7 +6,7 @@ import path from "node:path";
 import crypto from "node:crypto";
 
 const ROOT = process.cwd();
-const PAGES = ["index.html", "i-senz-medical.html", "404.html"];
+const PAGES = ["index.html", "i-senz-medical.html", "404.html", "ledger.html", "habitivity.html", "imosti.html"];
 const MEDIA = new Set([".webp", ".png", ".jpg", ".jpeg", ".svg", ".pdf"]);
 const errors = [];
 const notes = [];

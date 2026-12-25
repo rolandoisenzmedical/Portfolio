@@ -245,3 +245,21 @@ h1 { font-size: clamp(3.45rem, 7.5vw, 6.5rem); letter-spacing: -.075em; line-hei
 .habitivity-project { margin-top: 1rem; }
 .habitivity-thumbnail { justify-content: center; min-height: 12rem; }
 .habitivity-thumbnail img { width: clamp(5rem, 13vw, 10rem); border: 0; }
+.mode:not([hidden]) { display:flex; padding:3px; margin-left:.65rem; border:1px solid var(--rule); border-radius:2rem; background:var(--surface); }
+.mode button { font: 600 .84rem Geist, sans-serif; color:var(--muted); background:transparent; border:0; border-radius:2rem; padding:0 .95rem; min-height:34px; cursor:pointer; }
+.mode button:hover {color:var(--accent)}
+.mode [aria-pressed=true] { background:var(--tint); color:var(--accent); }
+.intro-panel::before {opacity:.22; background-size:19px 19px}
+.intro-panel {border-radius:1rem; padding-block:clamp(2rem,5vw,4rem)}
+.intro-summary {line-height:1.65}
+.intro-links {margin-top:1.65rem; gap:1rem 1.6rem}
+.intro-links a:not(.intro-action) {text-decoration-color:var(--strong-rule)}
+.intro-action {padding:.65rem 1.2rem; border-radius:.55rem}
+.work {padding-top:2.5rem}
+@media(max-width:490px){
+.site-nav {display:grid; grid-template-columns:repeat(3,auto); padding-block:.6rem}
+.mode:not([hidden]) {grid-column:1/-1;justify-self:end}
+.site-header {align-items:flex-start}
+.brand {margin-top:.6rem}
+.intro-links {font-size:.9rem}
+}

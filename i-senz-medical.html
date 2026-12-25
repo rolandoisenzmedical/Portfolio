@@ -5,7 +5,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; script-src 'self'; object-src 'none'; form-action 'none'; img-src 'self'; style-src 'self'; font-src 'self'; manifest-src 'self'">
   <meta name="referrer" content="no-referrer">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark">
+  <meta name="color-scheme" content="dark light">
   <meta name="theme-color" content="#111419">
   <meta name="author" content="Rolando III Ebuenga">
   <meta name="description" content="A case study about building a WordPress block theme and a searchable ophthalmology catalog for I-Senz Medical.">
@@ -21,40 +21,33 @@
   <meta property="og:image:alt" content="I-Senz Medical WordPress catalog case study, with the Products page">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://rolandoisenzmedical.github.io/Portfolio/i-senz-medical.html">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+
   <link rel="manifest" href="site.webmanifest">
   <link rel="preload" href="fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
   <script src="theme.js"></script>
-  <link rel="stylesheet" href="style.css?v=e1a6f33921">
+  <link rel="stylesheet" href="style.css?v=72f44ae561">
   <script src="scroll-reveal.js" defer></script>
-</head>
-<body class="case-page">
-  <a href="#main" class="skip">Skip to content</a>
+<link rel="stylesheet" href="emerald.css"><script defer src="story.js"></script><link rel="stylesheet" href="identity.css"></head>
+<body data-design="d" class="case-page">
+  <a href="#main" class="skip">Skip to Content</a>
   <header class="site-header frame">
-    <a class="brand" href="index.html" aria-label="Rolando III Ebuenga, home">re<span>.</span></a>
+
     <nav class="site-nav" aria-label="Main navigation">
-      <a href="index.html#work">Work</a>
-      <a href="index.html#about">About</a>
+      <a href="index.html#work">Projects</a>
+      <a href="index.html#about">About</a><a href="index.html#journey">Journey</a>
       <a href="#contact">Contact</a>
-      <button class="theme-toggle" type="button" aria-label="Light mode" aria-pressed="false" hidden>
-        <svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
-          <circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4m11.2-11.2L19 5"/>
-        </svg>
-        <svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true">
-          <path d="M20.8 14.2A9 9 0 0 1 9.8 3.2a9 9 0 1 0 11 11Z"/>
-        </svg>
-      </button>
+      <div class="mode" role="group" aria-label="Color theme" hidden><button type="button" data-mode="light" aria-label="Light mode" title="Light mode"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button><button type="button" data-mode="dark" aria-label="Dark mode" title="Dark mode"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 14A9.3 9.3 0 0 1 10 3a9.2 9.2 0 1 0 11 11Z"/></svg></button></div>
     </nav>
   </header>
   <main id="main" class="frame" tabindex="-1">
     <section class="case-hero" aria-labelledby="case-title">
-      <a href="index.html#work" class="back">← Back to work</a>
-      <p class="role">WordPress case study</p>
+      <a href="index.html#work" class="back">Back to Projects</a>
+      <p class="role">WordPress Case Study</p>
       <h1 id="case-title">I-Senz Medical<span>.</span></h1>
       <p class="case-intro">I built an ophthalmology catalog for clinicians, hospital buyers, and clinic staff who need to find equipment, lenses, and related products.</p>
       <dl class="facts">
-        <div><dt>My role</dt><dd>Theme and catalog development</dd></div>
+        <div><dt>My Role</dt><dd>Theme and catalog development</dd></div>
         <div><dt>Platform</dt><dd>WordPress block theme</dd></div>
         <div><dt>Scope</dt><dd>Theme, product catalog, supplier directory</dd></div>
       </dl>
@@ -62,7 +55,7 @@
     </section>
 
     <section class="project-gallery" aria-labelledby="gallery-title">
-      <h2 id="gallery-title">Inside the catalog</h2>
+      <h2 id="gallery-title">Inside the Catalog</h2>
       <div class="gallery-grid">
         <figure><img src="products.webp" width="1280" height="950" loading="lazy" decoding="async" alt="I-Senz Medical Products page with search and category filters"><figcaption>The Products page groups ophthalmology equipment, lenses, and supplies.</figcaption></figure>
         <figure><img src="suppliers.webp" width="1280" height="950" loading="lazy" decoding="async" alt="I-Senz Medical Suppliers page with search and supplier profiles"><figcaption>The supplier directory gives buyers a place to look up manufacturers.</figcaption></figure>
@@ -71,11 +64,11 @@
 
     <div class="case-content">
       <section class="case-section">
-        <h2>Why I added Quick View</h2>
+        <h2>Why I Added Quick View</h2>
         <p>Buyers may need to check several products in one search. Clicking a product photo opens Quick View so they can inspect it and return to the same filtered results.</p>
       </section>
       <section class="case-section">
-        <h2>How I built it</h2>
+        <h2>How I Built It</h2>
         <p>I built a WordPress block theme with reusable page templates, navigation, and a footer. The product catalog and supplier directory each have their own search. The catalog’s search, filtering, and Quick View state are written in TypeScript. The Contact page explains how to reach the office and get equipment support.</p>
       </section>
       <section class="case-section">
@@ -83,22 +76,13 @@
         <p>Buyers can search products and suppliers separately and preview a product without losing their filtered results. The theme keeps navigation, contact details, and the footer consistent across every page.</p>
       </section>
     </div>
-    <section class="contact" id="contact" aria-labelledby="contact-title">
-      <div class="contact-copy">
-        <h2 id="contact-title">Get in touch</h2>
-        <p class="availability">Currently available for freelance and full-time opportunities.</p>
-      </div>
-      <div class="contact-links">
-        <a href="mailto:ebuenga.rolando2003@gmail.com"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#4285f4" d="M1 7v12h4V9z"/><path fill="#34a853" d="M19 9v10h4V7z"/><path fill="#ea4335" d="M5 5l7 5 7-5v5l-7 5-7-5z"/><path fill="#c5221f" d="M1 6a2 2 0 0 1 3-2l1 1v5L1 7z"/><path fill="#fbbc04" d="M23 6a2 2 0 0 0-3-2l-1 1v5l4-3z"/></svg> Email me</a>
-        <a href="https://github.com/rolandoisenzmedical"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.8-1.33-3.8-1.33-.5-1.3-1.24-1.64-1.24-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.29-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.29-.5-1.43.11-2.98 0 0 .95-.3 3.09 1.15a10.74 10.74 0 0 1 5.63 0c2.15-1.45 3.08-1.15 3.08-1.15.62 1.55.24 2.69.12 2.98.72.79 1.16 1.79 1.16 3.02 0 4.32-2.64 5.27-5.15 5.55.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.25 11.25 0 0 0 12 .75Z"/></svg> GitHub</a>
-        <a href="https://ph.linkedin.com/in/rolando-iii-ebuenga-747231304"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="1" y="1" width="22" height="22" rx="4" fill="#78bfff"/><path fill="#111419" d="M5 9h3v10H5zm1.5-4a1.6 1.6 0 1 0 0 3.2 1.6 1.6 0 0 0 0-3.2zM10 9h3v1.3a3.4 3.4 0 0 1 2.9-1.5c2.5 0 3.6 1.5 3.6 4V19h-3v-5.8c0-1.2-.5-1.9-1.6-1.9s-1.9.8-1.9 2V19h-3z"/></svg> LinkedIn</a>
-      </div>
-    </section>
-  </main>
-  <footer class="footer-shell">
-    <div class="frame footer">
-      <span>© 2026 Rolando III Ebuenga</span>
-    </div>
-  </footer>
+    </main>
+<footer class="closing" id="contact"><div class="frame">
+<div class="closing-grid"><div><h2>Get in Touch</h2>
+<p>I'm available for full-time roles and freelance projects.</p>
+</div>
+<nav aria-label="Footer"><h3>Explore</h3><a href="index.html#about">About Me</a><a href="index.html#work">Featured Projects</a><a href="index.html#skills">Technical Skills</a></nav>
+<div><h3>Connect</h3><a href="mailto:ebuenga.rolando2003@gmail.com"><svg width="19" height="19" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h20v14H2zM2 5l10 8L22 5"/></svg>Email</a><a href="https://github.com/rolandoisenzmedical"><svg width="19" height="19" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6l-6 6 6 6m8-12 6 6-6 6M14 3l-4 18"/></svg>GitHub</a><a href="https://ph.linkedin.com/in/rolando-iii-ebuenga-747231304"><svg width="19" height="19" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10v10M5 5v1M10 20V10m0 5c0-7 9-7 9 0v5"/></svg>LinkedIn</a><a href="rolando-ebuenga-resume.pdf"><svg width="19" height="19" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2h10l4 4v16H5zM9 11h6m-6 5h6"/></svg>View R&eacute;sum&eacute;</a></div></div>
+<div class="signature"><a href="#main">Back to Top</a><span>&copy; 2026 Rolando III Ebuenga</span></div></div></footer>
 </body>
 </html>
